@@ -31,3 +31,8 @@
 - 재배포·수정 시 원작자 표시(© 2026 gamtae94)와 원본 저장소 링크를 유지해 주세요.
 
 Copyright © 2026 gamtae94
+
+# 기여
+
+- 기여는 언제나 환영합니다. 기여한 코드는 AGPL-3.0-or-later, 문서는 CC BY-NC-SA 4.0으로 배포되는 데 동의하는 것으로 봅니다.
+- 커밋마다 DCO(Developer Certificate of Origin, https://developercertificate.org/) 서명을 붙여 주세요. `git commit -s`로 커밋하면 `Signed-off-by:` 줄이 자동으로 들어갑니다.
